@@ -1,6 +1,42 @@
 [
   {
     "s_no": 1,
+    "organization": "FACT Recruitment 2026",
+    "post": "Technician (Process), Craftsman (Fitter)",
+    "vacancies": "2",
+    "qualification": "ITI",
+    "detail_qualification": "B.Sc, Diploma, ITI",
+    "job_type": "contract",
+    "location": "KL",
+    "last_date": "08-12-2026",
+    "apply_mode": "Offline",
+    "official_site": "https://fact.co.in",
+    "notification_pdf": "https://fact.co.in/images/upload/Recruitment-Notification-No.12-2026-dated-01.12.2026_1352.pdf",
+    "application_fee": "",
+    "age_limit_min": "",
+    "age_limit_max": "64",
+    "salary": "Rs 14,000 / Rs 13,000"
+  },
+  {
+    "s_no": 2,
+    "organization": "CSIR-IICT Recruitment 2026",
+    "post": "Project Associate, Research Associate and More",
+    "vacancies": "13",
+    "qualification": "Engineering",
+    "detail_qualification": "B.Tech/B.E, M.E/M.Tech, M.Pharma, M.Phil/Ph.D, M.Sc",
+    "job_type": "contract",
+    "location": "TS",
+    "last_date": "09-12-2026",
+    "apply_mode": "Offline",
+    "official_site": "https://www.iict.res.in",
+    "notification_pdf": "https://iict.res.in/career/Walk-in-Interview_Notification_No._PS-10-2026_1796103219.pdf",
+    "application_fee": "",
+    "age_limit_min": "",
+    "age_limit_max": "40",
+    "salary": "Rs. 25,000"
+  },
+  {
+    "s_no": 3,
     "organization": "RVNL Recruitment 2026",
     "post": "Sr. Manager / Manager (Vigilance)",
     "vacancies": "1",
@@ -18,7 +54,7 @@
     "salary": "Rs. 50000-180000"
   },
   {
-    "s_no": 2,
+    "s_no": 4,
     "organization": "RVNL Additional General Manager Recruitment 2026",
     "post": "Additional General Manager (Electrical)",
     "vacancies": "1",
@@ -36,7 +72,7 @@
     "salary": "Parent pay plus deputation allowance"
   },
   {
-    "s_no": 3,
+    "s_no": 5,
     "organization": "CONCOR General Manager/C&O/Senior General Manager/C&O Recruitment 2026",
     "post": "General Manager/C&O (E-6)/Senior General Manager/C&O (E-7)",
     "vacancies": "1",
@@ -54,7 +90,7 @@
     "salary": "Rs. 90,000-2,60,000"
   },
   {
-    "s_no": 4,
+    "s_no": 6,
     "organization": "CBI-SUAPS Recruitment 2026",
     "post": "Faculty, Office Assistant",
     "vacancies": "3",
@@ -72,7 +108,7 @@
     "salary": "Rs.30000"
   },
   {
-    "s_no": 5,
+    "s_no": 7,
     "organization": "District Court, Khagaria Recruitment 2026",
     "post": "Clerk, Stenographer, Peon",
     "vacancies": "3",
@@ -90,7 +126,7 @@
     "salary": "50% of last drawn pay plus DA and TA"
   },
   {
-    "s_no": 6,
+    "s_no": 8,
     "organization": "IOCL Recruitment 2026",
     "post": "Trade Apprentice, Technician Apprentice and More",
     "vacancies": "20",
@@ -108,7 +144,7 @@
     "salary": ""
   },
   {
-    "s_no": 7,
+    "s_no": 9,
     "organization": "Union Bank of India Chief Risk Officer Recruitment 2026",
     "post": "Chief Risk Officer",
     "vacancies": "1",
