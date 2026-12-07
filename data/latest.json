@@ -15,7 +15,19 @@
     "application_fee": "",
     "age_limit_min": "",
     "age_limit_max": "69",
-    "salary": "Rs 56,100-67,700"
+    "salary": "Rs 56,100-67,700",
+    "recruitment_year": "2026",
+    "department": "",
+    "advertisement_number": "03/2026",
+    "reference_number": "",
+    "notification_date": "",
+    "application_start_date": "",
+    "eligibility_cutoff_date": "",
+    "interview_dates": "16 December 2026",
+    "selection_process": "",
+    "experience": "",
+    "language_requirement": "",
+    "contract_duration": ""
   },
   {
     "s_no": 2,
@@ -33,7 +45,19 @@
     "application_fee": "",
     "age_limit_min": "",
     "age_limit_max": "25",
-    "salary": "Rs. 10,560 - 17,500"
+    "salary": "Rs. 10,560 - 17,500",
+    "recruitment_year": "2026",
+    "department": "",
+    "advertisement_number": "170004/2026/NAMU/APP (dated 07/12/2026)",
+    "reference_number": "",
+    "notification_date": "",
+    "application_start_date": "",
+    "eligibility_cutoff_date": "",
+    "interview_dates": "21 December 2026",
+    "selection_process": "",
+    "experience": "",
+    "language_requirement": "",
+    "contract_duration": ""
   },
   {
     "s_no": 3,
@@ -51,7 +75,19 @@
     "application_fee": "Rs. 550; SC/ST exempted",
     "age_limit_min": "21",
     "age_limit_max": "25",
-    "salary": "Rs. 56,100"
+    "salary": "Rs. 56,100",
+    "recruitment_year": "2026",
+    "department": "Ministry of Defence",
+    "advertisement_number": "",
+    "reference_number": "",
+    "notification_date": "",
+    "application_start_date": "14-12-2026",
+    "eligibility_cutoff_date": "",
+    "interview_dates": "",
+    "selection_process": "CGCAT, PSB, FSB, Medical Examination and Induction",
+    "experience": "",
+    "language_requirement": "",
+    "contract_duration": ""
   },
   {
     "s_no": 4,
@@ -69,7 +105,19 @@
     "application_fee": "Nil",
     "age_limit_min": "18",
     "age_limit_max": "25",
-    "salary": "Rs. 11,000-13,000"
+    "salary": "Rs. 11,000-13,000",
+    "recruitment_year": "2026",
+    "department": "",
+    "advertisement_number": "CSL/P&A/HRM/HRM GENERAL/PM_INTERNSHIP_SCHEME/2024/45",
+    "reference_number": "",
+    "notification_date": "",
+    "application_start_date": "",
+    "eligibility_cutoff_date": "",
+    "interview_dates": "",
+    "selection_process": "",
+    "experience": "",
+    "language_requirement": "",
+    "contract_duration": "Nine (9) months"
   },
   {
     "s_no": 5,
@@ -87,7 +135,19 @@
     "application_fee": "Rs. 500 for General/OBC Male Candidates",
     "age_limit_min": "18",
     "age_limit_max": "26",
-    "salary": "Rs. 74,000"
+    "salary": "Rs. 74,000",
+    "recruitment_year": "2027",
+    "department": "Department of Atomic Energy (DAE)",
+    "advertisement_number": "",
+    "reference_number": "",
+    "notification_date": "",
+    "application_start_date": "15-12-2026",
+    "eligibility_cutoff_date": "",
+    "interview_dates": "",
+    "selection_process": "CBT or GATE Screening, Selection Interview and Medical Fitness",
+    "experience": "",
+    "language_requirement": "",
+    "contract_duration": ""
   },
   {
     "s_no": 6,
@@ -105,6 +165,18 @@
     "application_fee": "Rs. 236/- (SC/ST, Ex-Servicemen, PwBD exempted)",
     "age_limit_min": "",
     "age_limit_max": "35",
-    "salary": "Rs. 45,000"
+    "salary": "Rs. 45,000",
+    "recruitment_year": "2026",
+    "department": "",
+    "advertisement_number": "FTA / 1 / 2026",
+    "reference_number": "",
+    "notification_date": "",
+    "application_start_date": "",
+    "eligibility_cutoff_date": "",
+    "interview_dates": "",
+    "selection_process": "",
+    "experience": "",
+    "language_requirement": "",
+    "contract_duration": "2 years or completion of assignments, whichever is earlier"
   }
 ]
