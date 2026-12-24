@@ -1,6 +1,36 @@
 [
   {
     "s_no": 1,
+    "organization": "NMDC Recruitment 2026 - Apply Online from 5 January for 208 Junior Engineer and Junior Associate Pos",
+    "post": "Junior Engineer and Junior Associate Grade-I",
+    "vacancies": "208",
+    "qualification": "Diploma",
+    "detail_qualification": "Diploma in Engineering, B.Sc (Geology) and prescribed competency certificates wherever applicable",
+    "job_type": "full",
+    "location": "Central",
+    "last_date": "25-01-2027",
+    "apply_mode": "Offline",
+    "official_site": "https://www.nmdc.co.in",
+    "notification_pdf": "https://www.nmdc.co.in/cms-admin/Upload/Media_Gallery/a2938fd1dd674da085e347c0b949a69f_20261224143238117.pdf",
+    "application_fee": "Rs. 700 (Category-wise exemptions applicable) Apply Online Start Date | 5 Januar",
+    "age_limit_min": "18",
+    "age_limit_max": "30",
+    "salary": "Rs. 31,000 - 1,00,000",
+    "recruitment_year": "2026",
+    "department": "",
+    "advertisement_number": "07/2026",
+    "reference_number": "",
+    "notification_date": "17-12-2026",
+    "application_start_date": "",
+    "eligibility_cutoff_date": "25-01-2027",
+    "interview_dates": "",
+    "selection_process": "CBT/TBT, Document Verification, Supervisory Skill Test and Medical Fitness Test",
+    "experience": "",
+    "language_requirement": "",
+    "contract_duration": ""
+  },
+  {
+    "s_no": 2,
     "organization": "NMDC-CMDC Limited Recruitment 2026",
     "post": "Safety Officer, Training Officer, Mine Surveyor, Assistant Mine Manager, Blasting Manager, Electrical Engineer, Geologist, Mechanical Engineer, Mine Foreman, Welfare Officer, Blaster, Mining Mate, Attendance Clerk, Magazine Keeper",
     "vacancies": "55",
@@ -30,7 +60,7 @@
     "contract_duration": "Up to three years initially or till age 60 years, whichever is earlier"
   },
   {
-    "s_no": 2,
+    "s_no": 3,
     "organization": "Belagavi District Court Recruitment 2026",
     "post": "Peon, Process Server, Typist, Typist-Copyist, Stenographer Grade III",
     "vacancies": "95",
@@ -60,7 +90,7 @@
     "contract_duration": ""
   },
   {
-    "s_no": 3,
+    "s_no": 4,
     "organization": "Hanumakonda District Court Recruitment 2026",
     "post": "Addl. Public Prosecutor (Tenure)",
     "vacancies": "1",
@@ -90,7 +120,7 @@
     "contract_duration": "Tenure"
   },
   {
-    "s_no": 4,
+    "s_no": 5,
     "organization": "District Court, Kadapa Recruitment 2026",
     "post": "Special Judicial Magistrate of II Class",
     "vacancies": "6",
@@ -120,7 +150,7 @@
     "contract_duration": ""
   },
   {
-    "s_no": 5,
+    "s_no": 6,
     "organization": "UIIC Assistant Recruitment 2026",
     "post": "Assistant",
     "vacancies": "400",
@@ -150,7 +180,7 @@
     "contract_duration": ""
   },
   {
-    "s_no": 6,
+    "s_no": 7,
     "organization": "RRC Western Railway Apprentice Recruitment 2026",
     "post": "Act Apprentice",
     "vacancies": "6473",
@@ -180,7 +210,7 @@
     "contract_duration": "1 Year"
   },
   {
-    "s_no": 7,
+    "s_no": 8,
     "organization": "NPCIL Kalpakkam Recruitment 2026",
     "post": "Stipendiary Trainee/Scientific Assistant, Stipendiary Trainee/Technician, Assist",
     "vacancies": "68",
@@ -210,7 +240,7 @@
     "contract_duration": ""
   },
   {
-    "s_no": 8,
+    "s_no": 9,
     "organization": "NTPC Executive (Internal Audit) Recruitment 2026",
     "post": "Vacancies | Pay",
     "vacancies": "3",
@@ -240,7 +270,7 @@
     "contract_duration": "3 years (extendable by 2 years)"
   },
   {
-    "s_no": 9,
+    "s_no": 10,
     "organization": "DHS Thoothukudi Recruitment 2021",
     "post": "Immunization Computer Assistant, Data Entry Operator, Senior Treatment Supervisor, Occupational Therapist, Medical Officer, Staff Nurse, Multipurpose Hospital Worker, Account Assistant, Health Inspector Gr.II, Yoga & Naturopathy Doctors, Siddha Doctor, Nursing Therapist",
     "vacancies": "36",
@@ -270,7 +300,7 @@
     "contract_duration": "11 months"
   },
   {
-    "s_no": 10,
+    "s_no": 11,
     "organization": "ICAR-National Bureau of Soil Survey and Land Use Planning (ICAR-NBSS&LUP), Regional Centre, Udaipur",
     "post": "Project Associate (RS&GIS)",
     "vacancies": "1",
@@ -300,7 +330,7 @@
     "contract_duration": "1 year"
   },
   {
-    "s_no": 11,
+    "s_no": 12,
     "organization": "ICAR-Central Plantation Crops Research Institute (ICAR-CPCRI)",
     "post": "Field Assistant",
     "vacancies": "1",
@@ -330,7 +360,7 @@
     "contract_duration": "1 Year"
   },
   {
-    "s_no": 12,
+    "s_no": 13,
     "organization": "ICAR-Central Rice Research Institute, Cuttack Recruitment 2026",
     "post": "Vacancies | Pay",
     "vacancies": "2",
@@ -360,7 +390,7 @@
     "contract_duration": "Up to 31-03-2027 or till completion of project"
   },
   {
-    "s_no": 13,
+    "s_no": 14,
     "organization": "ESIC Hyderabad Recruitment 2026",
     "post": "Professor, Associate Professor, Assistant Professor and Senior Resident",
     "vacancies": "68",
@@ -390,7 +420,7 @@
     "contract_duration": ""
   },
   {
-    "s_no": 14,
+    "s_no": 15,
     "organization": "ICMR - National Institute of Tribal Health Research (ICMR NITHR) Recruitment 2026",
     "post": "Medical Consultant, Project Research Scientist, Project Technical Support, Data Entry Operator, Nurse, Manager Cum MSW, MTS, Driver",
     "vacancies": "31",
