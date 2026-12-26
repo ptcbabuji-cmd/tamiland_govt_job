@@ -1,6 +1,36 @@
 [
   {
     "s_no": 1,
+    "organization": "LIC HFL Junior Assistant Recruitment 2026 – Apply Online for 16 Posts",
+    "post": "",
+    "vacancies": "16",
+    "qualification": "",
+    "detail_qualification": "",
+    "job_type": "full",
+    "location": "Central",
+    "last_date": "23-01-2027",
+    "apply_mode": "Offline",
+    "official_site": "https://online.lichousing.com",
+    "notification_pdf": "https://cdn.lichousing.com/2026/12/Junior-Assistant-Recruitment-Notification-December-2027.pdf",
+    "application_fee": "",
+    "age_limit_min": "21",
+    "age_limit_max": "30",
+    "salary": "",
+    "recruitment_year": "2026",
+    "department": "",
+    "advertisement_number": "",
+    "reference_number": "",
+    "notification_date": "",
+    "application_start_date": "",
+    "eligibility_cutoff_date": "",
+    "interview_dates": "",
+    "selection_process": "",
+    "experience": "",
+    "language_requirement": "",
+    "contract_duration": ""
+  },
+  {
+    "s_no": 2,
     "organization": "GRSE Cost Trainee Recruitment 2026",
     "post": "Cost Trainee",
     "vacancies": "2",
@@ -30,7 +60,7 @@
     "contract_duration": "3 years"
   },
   {
-    "s_no": 2,
+    "s_no": 3,
     "organization": "ESIC Junior Engineer Recruitment 2026",
     "post": "Junior Engineer (JE) – Civil, Electrical",
     "vacancies": "4",
@@ -60,7 +90,7 @@
     "contract_duration": "1 year (extendable by 1 year)"
   },
   {
-    "s_no": 3,
+    "s_no": 4,
     "organization": "Indian Army SSC Tech 69th Recruitment 2027",
     "post": "Short Service Commission (Technical)",
     "vacancies": "151",
